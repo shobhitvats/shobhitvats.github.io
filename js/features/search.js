@@ -28,6 +28,7 @@
         { title: 'Outlier — Data Annotator & LLM Evaluator', type: 'Experience', url: `${prefix}projects/outlier.html`, keywords: 'outlier rlhf blackbeard ather springer hallucination' },
         { title: 'IISER Pune (Sai Lab) — Computational Structural Biology', type: 'Research', url: `${prefix}projects/sai-lab.html`, keywords: 'pnictogen tetrel chalcogen cxxc ramachandran param brahma' },
         { title: 'MolBridge: NonCovalent Atlas (Live App)', type: 'Project', url: `${prefix}projects/molbridge.html`, keywords: 'protein noncovalent streamlit fastapi numba pdb' },
+        { title: 'SciForge — Reproducible Scientific Computing Workbench', type: 'Project', url: `${prefix}projects/sciforge.html`, keywords: 'sciforge open core apache 2.0 computational biology chemistry physics materials data science wrroc ro-crate nextflow rdkit 0-token graph' },
         { title: 'ΔΔG Protein Stability Calculator', type: 'Project', url: `${prefix}projects/ddg.html`, keywords: 'amber cuda gpu mutation force field' },
         { title: 'OptiScan Static Analysis Engine', type: 'Project', url: `${prefix}projects/optiscan.html`, keywords: 'libcst python performance zero false positive' },
         { title: 'Aegis Intelligence Platform', type: 'Project', url: `${prefix}projects/aegis.html`, keywords: 'playwright mv3 daas scraping sqlite' },

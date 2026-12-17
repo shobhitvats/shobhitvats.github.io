@@ -35,6 +35,7 @@ const ALL_PAGES = [
   'contact.html',
   'beyond.html',
   'projects/index.html',
+  'projects/sciforge.html',
   'projects/molbridge.html',
   'projects/velsera.html',
   'projects/sciops.html',
@@ -633,7 +634,7 @@ describe('Tier 1: Feature Presence & Content Accuracy', () => {
 
       const sitemap = fs.readFileSync(sitemapPath, 'utf8');
       const urlCount = (sitemap.match(/<loc>https:\/\/shobhitvats\.github\.io\//g) || []).length;
-      assert.equal(urlCount, 16, `sitemap.xml must contain all 16 canonical URLs (got ${urlCount})`);
+      assert.equal(urlCount, ALL_PAGES.length, `sitemap.xml must contain all ${ALL_PAGES.length} canonical URLs (got ${urlCount})`);
     });
 
     it('F13.5: Verified public GitHub repo links appear on engineering pages with noopener noreferrer', () => {

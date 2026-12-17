@@ -33,6 +33,7 @@ const ALL_PAGES = [
   'beyond.html',
   '404.html',
   'projects/index.html',
+  'projects/sciforge.html',
   'projects/molbridge.html',
   'projects/velsera.html',
   'projects/sciops.html',

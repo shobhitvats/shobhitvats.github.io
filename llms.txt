@@ -17,6 +17,7 @@
 
 ## Featured Case Studies & Platforms
 - [MolBridge: NonCovalent Atlas](https://shobhitvats.github.io/projects/molbridge.html): Open-access structural bioinformatics platform (Streamlit, FastAPI, Numba/Rust) mapping 15+ noncovalent interaction families.
+- [SciForge — Reproducible Scientific Computing Workbench](https://shobhitvats.github.io/projects/sciforge.html): Independent clean-room Apache-2.0 workbench across 5 disciplines with 16 benchmarked engines, 0-token capability graph routing, cryptographic WRROC 1.1 provenance, and Enterprise Batch 1 early access (`https://sciforge.shobhitvats1122.workers.dev`).
 - [Velsera — KB V&V Comparator Automation](https://shobhitvats.github.io/projects/velsera.html): Standalone clinical genomics validator & comparator achieving 100% team adoption across 3+ UAT rounds (endorsed by Dr. Gargi Nanda).
 - [Nucleovir Therapeutics — Scientific Operations & Infrastructure](https://shobhitvats.github.io/projects/sciops.html): Founder's Office project systems, digital record organisation, documentation, and internal NAS/Samba setup (certified by Dr. Yogesh Ostwal, PhD).
 - [Outlier — STEM LLM Evaluation, RLHF & Reasoning Audits](https://shobhitvats.github.io/projects/outlier.html): Frontier STEM LLM reasoning verification, hallucination auditing, RLHF critiques, and GEM prompting across Blackbeard, Ather, and Springer.
